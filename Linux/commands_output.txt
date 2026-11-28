@@ -1,0 +1,63 @@
+===== ls -la ~ =====
+total 92
+drwxr-x--- 13 kartik kartik  4096 Nov 28 09:35 .
+drwxr-xr-x  3 root   root    4096 Nov  2 17:03 ..
+-rw-------  1 kartik kartik 11684 Nov 27 16:54 .bash_history
+-rw-r--r--  1 kartik kartik   220 Nov  2 17:03 .bash_logout
+-rw-r--r--  1 kartik kartik  3771 Nov  2 17:03 .bashrc
+drwxr-x---  4 kartik kartik  4096 Nov  2 17:05 .cache
+drwxr-x---  3 kartik kartik  4096 Nov  2 17:05 .config
+drwxr-xr-x  6 kartik kartik  4096 Nov 24 12:42 .git
+-rw-r--r--  1 kartik kartik    97 Nov 17 15:14 .gitconfig
+drwxr-xr-x  2 kartik kartik  4096 Nov  2 17:05 .landscape
+-rw-------  1 kartik kartik    20 Nov 24 12:54 .lesshst
+drwx------  3 kartik kartik  4096 Nov  2 17:05 .local
+-rw-r--r--  1 kartik kartik     0 Nov 28 03:47 .motd_shown
+-rw-r--r--  1 kartik kartik   807 Nov  2 17:03 .profile
+drwxr-xr-x  8 kartik kartik  4096 Nov 28 09:35 DeveloperPortfolio
+drwxr-xr-x  3 kartik kartik  4096 Nov 16 05:57 chucha
+drwxr-xr-x  3 kartik kartik  4096 Nov 10 12:40 cse103_lab
+drwxr-xr-x  3 kartik kartik  4096 Nov 27 16:05 developer-portfolio
+drwxr-xr-x  3 kartik kartik  4096 Nov 12 22:29 projectgit
+-rw-r--r--  1 kartik kartik   251 Nov  4 15:31 script.sh
+-rw-r--r--  1 kartik kartik    36 Nov  2 17:09 script.sh.save
+drwxr-xr-x  2 kartik kartik  4096 Nov  2 17:05 shaurya
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.3  0.3  24212 15404 ?        Ss   09:34   0:01 /sbin/init
+root           2  0.0  0.0   3820  2528 hvc0     Sl+  09:34   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   09:34   0:00 init-watcher
+root           7  0.0  0.0   3820  2296 hvc0     Sl+  09:34   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          53  0.0  0.4  50648 18000 ?        S<s  09:34   0:00 /usr/lib/systemd/systemd-journald
+systemd+      88  0.0  0.3  22416 14528 ?        Ss   09:34   0:00 /usr/lib/systemd/systemd-resolved
+root          95  0.1  0.3  34728 11980 ?        Ss   09:34   0:00 /usr/lib/systemd/systemd-udevd
+root         118  0.0  0.0   2888  1944 ?        Ss   09:34   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         119  0.0  0.0   4472  3120 ?        Ss   09:34   0:00 /usr/sbin/cron -f -P
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         238G   93G  145G  40% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.4G  955G   1% /
+none            1.9G   36K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.4M  1.9G   1% /init
+none            1.9G  516K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             238G   93G  145G  40% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           385M   12K  385M   1% /run/user/1000
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       502Mi       3.2Gi       4.1Mi       170Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
