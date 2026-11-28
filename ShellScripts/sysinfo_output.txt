@@ -1,0 +1,23 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+Name: Shaurya Chaudhary
+Roll Number: 2601730426 
+Date: Sat Nov 28 09:45:15 UTC 2026
+
+CPU Information:
+CPU(s):                                  8
+Model name:                              Intel(R) Core(TM) i5-8265U CPU @ 1.60GHz
+
+Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       508Mi       3.2Gi       4.1Mi       188Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Top 3 Processes by CPU Usage:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.3  24212 15408 ?        Ss   09:34   0:01 /sbin/init
+root         127  0.0  0.7  44096 29840 ?        Ss   09:34   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root          95  0.0  0.3  34728 11980 ?        Ss   09:34   0:00 /usr/lib/systemd/systemd-udevd
+
+Report generated successfully.
